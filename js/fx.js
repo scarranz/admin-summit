@@ -54,7 +54,7 @@ export function renderFxEditor() {
   if (!head || !body) return;
 
   const monthNames = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  const yearsToShow = [2022, 2023, 2024, 2025, 2026];
+  const yearsToShow = [2022, 2023, 2024, 2025, 2026, 2027];
 
   let headHtml = '<tr><th class="fx-year-th">Year</th>';
   monthNames.forEach(m => { headHtml += `<th class="fx-month-th">${m}</th>`; });

@@ -38,7 +38,7 @@ function toggleOvYear(year) {
 }
 
 function expandAllOvYears() {
-  ovState.yearsOpen = new Set([2022, 2023, 2024, 2025, 2026]);
+  ovState.yearsOpen = new Set([2022, 2023, 2024, 2025, 2026, 2027]);
   renderOvTable();
 }
 
@@ -235,7 +235,7 @@ function getOvChartData() {
   }
 
   if (ovState.chart.granularity === 'yearly') {
-    let yearsToShow = [2022, 2023, 2024, 2025, 2026];
+    let yearsToShow = [2022, 2023, 2024, 2025, 2026, 2027];
     if (ovState.chart.range === 'ytd') yearsToShow = [curYear];
     else if (ovState.chart.range === '6m' || ovState.chart.range === '12m' || ovState.chart.range === '24m') {
       const monthsBack = ovState.chart.range === '6m' ? 6 : ovState.chart.range === '12m' ? 12 : 24;
@@ -523,7 +523,7 @@ function renderOvTable() {
   const body = document.getElementById('ovTableBody');
   if (!head || !body) return;
 
-  const YEARS_OV = [2022, 2023, 2024, 2025, 2026];
+  const YEARS_OV = [2022, 2023, 2024, 2025, 2026, 2027];
   const MONTH_NAMES_OV = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
   // ─── Per-cell helpers ───

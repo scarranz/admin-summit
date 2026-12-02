@@ -45,7 +45,7 @@ function getLine(subcat) {
 // ─── State ───
 
 const expState = {
-  yearsOpen: new Set([2026]),
+  yearsOpen: new Set([2027]),
   view: 'category',
   showInactive: false,
   inactiveOverrides: new Map(),
@@ -943,7 +943,7 @@ function addExpenseLineItem() {
   const now = new Date();
   const curYear = now.getFullYear();
   const curMonth = now.getMonth() + 1;
-  const yearOpts = [2026, 2025, 2024, 2023, 2022].map(y =>
+  const yearOpts = [2027, 2026, 2025, 2024, 2023, 2022].map(y =>
     `<option value="${y}" ${y === curYear ? 'selected' : ''}>${y}</option>`
   ).join('');
   const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -1783,7 +1783,7 @@ function getExpChartData() {
   const labels = [], fullLabels = [], actual = [], projected = [];
   const shortMonths = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-  [2023, 2024, 2025, 2026].forEach(y => {
+  [2023, 2024, 2025, 2026, 2027].forEach(y => {
     for (let m = 1; m <= 12; m++) {
       if (!expIsInRange(y, m)) continue;
       const label = m === 1 ? `${shortMonths[m - 1]} ${String(y).slice(-2)}` : shortMonths[m - 1];

@@ -19,7 +19,7 @@ export let REVENUE_DATA = [];
 let _dataLoaded = false;
 
 const revState = {
-  yearsOpen: new Set([2026]),
+  yearsOpen: new Set([2027]),
   banksOpen: new Set(),
   visibleBanks: new Set(['ML', 'JPM', 'UBS', 'GS']),
   inactiveOverrides: new Map(),
@@ -1049,7 +1049,7 @@ function getChartData() {
       projected.push(0);
     }
 
-    [2023, 2024, 2025, 2026].forEach(y => {
+    [2023, 2024, 2025, 2026, 2027].forEach(y => {
       for (let m = 1; m <= 12; m++) {
         if (!isInRange(y, m)) continue;
 

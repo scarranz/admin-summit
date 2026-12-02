@@ -61,7 +61,7 @@ function togglePayYear(year) {
 }
 
 function expandAllYearsPayroll() {
-  payState.yearsOpen = new Set([2022, 2023, 2024, 2025, 2026]);
+  payState.yearsOpen = new Set([2022, 2023, 2024, 2025, 2026, 2027]);
   renderPayroll();
 }
 
@@ -831,7 +831,7 @@ function getPayChartData() {
     }
   }
 
-  [2023, 2024, 2025, 2026].forEach(y => {
+  [2023, 2024, 2025, 2026, 2027].forEach(y => {
     for (let m = 1; m <= 12; m++) {
       if (!payIsInRange(y, m)) continue;
 
